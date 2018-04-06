@@ -1,0 +1,3 @@
+- 开发功能基于develop分支，合并请求也是指向develop(务必记住)
+- 提交规范请看[点我](https://github.com/pcjun/shop/wiki/commitlint%E5%92%8C%E6%9B%B4%E6%96%B0%E6%97%A5%E5%BF%97)
+- 如果有release版本，合并请求指向release版本
